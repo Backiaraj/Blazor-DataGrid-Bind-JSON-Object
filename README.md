@@ -28,14 +28,19 @@ This sample demonstrates how to bind JSON data to the Syncfusion [Blazor DataGri
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `BindJsonObject.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Blazor-DataGrid-Bind-JSON-Object
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
