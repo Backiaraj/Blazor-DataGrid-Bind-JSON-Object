@@ -46,12 +46,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-- `Pages/` — contains the Razor page that renders the Syncfusion Blazor DataGrid and performs JSON data binding.
-- `GridData.cs` — defines the model used to deserialize and represent the JSON records displayed in the grid.
-- `bind-data.json` — JSON data source consumed by the sample.
-
 ## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
